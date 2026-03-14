@@ -1,0 +1,8 @@
+ [INFO ] 2026-02-25 20:33:52.274 [main] RestAssuredAutomationFramework - Create User executed
+[INFO ] 2026-02-25 20:33:55.616 [main] RestAssuredAutomationFramework - Get User executed
+[INFO ] 2026-02-25 20:33:56.830 [main] RestAssuredAutomationFramework - Update User executed
+[INFO ] 2026-02-25 20:33:57.958 [main] RestAssuredAutomationFramework - delete User executed
+[INFO ] 2026-02-27 21:38:10.687 [main] RestAssuredAutomationFramework - Create User executed
+[INFO ] 2026-02-27 21:38:14.093 [main] RestAssuredAutomationFramework - Get User executed
+[INFO ] 2026-02-27 21:38:15.542 [main] RestAssuredAutomationFramework - Update User executed
+[INFO ] 2026-02-27 21:38:17.078 [main] RestAssuredAutomationFramework - delete User executed

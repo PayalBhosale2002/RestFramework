@@ -1,0 +1,13 @@
+<suite name="Suite">
+
+    <listeners>
+        <listener class-name="ReviseRestAssured.ExtentReportss"/>
+    </listeners>
+
+    <test thread-count="5" name="Test">
+        <classes>
+            <class name="ReviseRestAssured.Testt"/>
+        </classes>
+    </test>
+
+</suite>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="२०२६-०२-२५T२०:३३:४४ IST" name="Suite" finished-at="२०२६-०२-२५T२०:३३:५७ IST" duration-ms="13092">
+    <groups>
+    </groups>
+    <test started-at="२०२६-०२-२५T२०:३३:४४ IST" name="Test" finished-at="२०२६-०२-२५T२०:३३:५७ IST" duration-ms="13092">
+      <class name="api.testcases.userTest">
+        <test-method is-config="true" signature="generateTestData()[pri:0, instance:api.testcases.userTest@792b749c]" started-at="२०२६-०२-२५T२०:३३:४५ IST" name="generateTestData" finished-at="२०२६-०२-२५T२०:३३:४७ IST" duration-ms="1467" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- generateTestData -->
+        <test-method signature="testCreateUser()[pri:0, instance:api.testcases.userTest@792b749c]" started-at="२०२६-०२-२५T२०:३३:४७ IST" name="testCreateUser" finished-at="२०२६-०२-२५T२०:३३:५२ IST" duration-ms="5211" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUser -->
+        <test-method signature="testGetUser()[pri:1, instance:api.testcases.userTest@792b749c]" started-at="२०२६-०२-२५T२०:३३:५२ IST" name="testGetUser" finished-at="२०२६-०२-२५T२०:३३:५५ IST" depends-on-methods="api.testcases.userTest.testCreateUser" duration-ms="3295" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUser -->
+        <test-method signature="testUpdateUser()[pri:2, instance:api.testcases.userTest@792b749c]" started-at="२०२६-०२-२५T२०:३३:५५ IST" name="testUpdateUser" finished-at="२०२६-०२-२५T२०:३३:५६ IST" depends-on-methods="api.testcases.userTest.testCreateUser" duration-ms="1199" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdateUser -->
+        <test-method signature="testDeleteUser()[pri:3, instance:api.testcases.userTest@792b749c]" started-at="२०२६-०२-२५T२०:३३:५६ IST" name="testDeleteUser" finished-at="२०२६-०२-२५T२०:३३:५७ IST" depends-on-methods="api.testcases.userTest.testCreateUser" duration-ms="1117" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteUser -->
+      </class> <!-- api.testcases.userTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
